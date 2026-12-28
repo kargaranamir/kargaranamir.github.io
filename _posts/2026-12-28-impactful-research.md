@@ -63,8 +63,7 @@ I have also worked on understanding what multilingual and code models learn insi
 [CommonGlot](https://github.com/CommonGlot) is the non-profit, open-source initiative I lead for all languages. Its rule is simple: **we do impact.** Most language technology serves a few dozen languages; CommonGlot builds and documents the open tools, corpora, and benchmarks that reach the rest. It is now the open home of GlotSuite, and what I am working on there right now includes:
 
 - **A booklet for every language and script.** The [CommonGlot website](https://commonglot.github.io) is a directory, like Glottolog or Ethnologue but focused on technology, covering 7,000+ languages and 170+ scripts. Each language and writing system gets a page showing where it is spoken, how it is written, how endangered it is, and which language identifiers, corpora, language models, and OCR systems support it today. It makes the coverage gaps visible, which is the first step to closing them.
-- **[GlotUDHR](https://github.com/CommonGlot/udhr)**, the most complete collection of the Universal Declaration of Human Rights: 580 translations in 490 languages and 43 scripts, gathered from the Unicode UDHR collection and the UN's own PDFs.
-- **ByteFast**, a CPU-first, byte-level extension of fastText for faster and more robust language identification, towards the next generation of GlotLID.
+- **UDHR+**, a collection of translations of the Universal Declaration of Human Rights, one of the few texts that exists in hundreds of languages and scripts, and a common starting point for parallel data and evaluation.
 
 Most of the world's languages are still computationally invisible, and closing that gap will not come from another 0.3-point gain on English. It comes from open resources, from a public record of what exists, and from people who care about their languages working together.
 
