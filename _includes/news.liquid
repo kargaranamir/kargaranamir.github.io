@@ -1,6 +1,6 @@
 {% comment %}
   Local override of al_folio_core's news.liquid (v1.0.15): adds the
-  "see all the news here" line under the news on the about page, as on the old site.
+  nothing now; the "see all" link lives next to the "latest news" heading in about.liquid.
 {% endcomment %}
 <div class="news">
   {% if site.news != blank %}
@@ -32,9 +32,6 @@
         {% endfor %}
       </table>
     </div>
-    {% if include.limit %}
-      <p>see all the news <a href="{{ '/news/' | relative_url }}">here</a>.</p>
-    {% endif %}
   {% else %}
     <p>No news so far...</p>
   {% endif %}
