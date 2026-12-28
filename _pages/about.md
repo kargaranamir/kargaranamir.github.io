@@ -30,7 +30,8 @@ I have interned at [<b>Hugging Face</b>](https://huggingface.co), [<b>Microsoft<
 
 My research interests:
 
-- Multilingual and low-resource NLP
-- Web
-- Translation
-- Interpretability and evaluation of LLMs
+- **Language:** NLP, multilingual and low-resource languages, and translation
+- **Understanding models:** interpretability and evaluation of LLMs, efficiency, and privacy
+- **Beyond text:** video understanding, world models, and physical AI and robotics
+- **Systems:** agents and the web
+- **Foundations:** machine learning
