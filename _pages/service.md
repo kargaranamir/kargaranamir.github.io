@@ -21,7 +21,7 @@ nav_order: 4
 ### Organizing
 
 - **MELT @ COLM 2025**: co-organizer of the workshop ([website](https://melt-workshop.github.io/), [OpenReview](https://openreview.net/group?id=colmweb.org/COLM/2025/Workshop/MELT))
-- **CommonGlot**: I lead an open-source community for all languages
+- **CommonGlot**: I lead an open-source community for all languages ([GitHub](https://github.com/CommonGlot))
 - **SIGIranic**: I lead an open-source community for Iranian languages ([GitHub](https://github.com/sigiranic))
 
 ### Supervision
