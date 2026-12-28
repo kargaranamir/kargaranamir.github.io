@@ -3,7 +3,7 @@ layout: post
 title: On Impactful Research
 date: 2026-10-26 00:00:00-0400
 description: "Writing papers is easy; making an impact is not. An overview of my research and open-source work: the Glot tools from CIS NLP at LMU Munich, the CommonGlot and SIGIranic communities I lead, my answers to Graham Neubig's questions on impact, and what I want to do next."
-categories: personal-posts
+categories: paper-posts
 giscus_comments: false
 comments: false
 related_posts: false
