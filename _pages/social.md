@@ -18,6 +18,8 @@ Whenever something can be described with math, I get excited. But the further I 
 
 - **Color:** [green]({{ '/assets/img/green.png' | relative_url }})
 - **Math:** graph theory and cryptography
+- **Fruits:** passion fruit, pomegranate, greengage, and mangosteen
+- **Herbs and spices:** mountain thyme (*Thymus kotschyanus*), wild mint (*Mentha longifolia*), and mountain celery (*Kelussia odoratissima*)
 
 ### Profiles
 
