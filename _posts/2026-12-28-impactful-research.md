@@ -7,7 +7,7 @@ categories: personal-posts
 giscus_comments: false
 comments: false
 related_posts: false
-related_publications: kargaran-2023-glotlid, imanigooghari-2023-glot, kargaran-2024-glotcc, penedo-2025-fineweb2, mokhtarabadi-2026-iranic
+related_publications: kargaran-2023-glotlid, imanigooghari-2023-glot, kargaran-2024-glotcc, penedo-2025-fineweb2, penedo-2026-finetranslations, mokhtarabadi-2026-iranic
 ---
 
 I am Amir Hossein Kargaran. Most of my research is about one question: how do we make language technology work for the thousands of languages that are still left behind? This post is a short map of what I have worked on, the communities I lead, and the kind of research I want to do next.
@@ -40,7 +40,7 @@ In the same talk, he listed what makes a good language model system: accuracy on
 
 During my PhD at the [Center for Information and Language Processing (CIS)](https://cis.lmu.de) at LMU Munich, I built most of my open tools under [cisnlp](https://github.com/cisnlp), the group's GitHub organization. Together they form what I call [GlotSuite]({{ '/glotsuite/' | relative_url }}):
 
-- **GlotLID**, a language identifier for more than 2,000 labels, built for noisy web text {% cite kargaran-2023-glotlid %}.
+- **GlotLID**, a language identifier built for noisy web text {% cite kargaran-2023-glotlid %}. I am now building GlotLID v4, which covers more than 2,500 languages.
 - **Glot500**, a corpus and language model for 500+ languages {% cite imanigooghari-2023-glot %}.
 - **GlotScript**, for identifying the writing systems of thousands of languages {% cite kargaran-2024-glotscript %}.
 - **MaskLID**, for language identification in code-switched text {% cite kargaran-2024-masklid %}.
@@ -50,11 +50,14 @@ During my PhD at the [Center for Information and Language Processing (CIS)](http
 
 The part I am proudest of is that these tools are used beyond our own papers:
 
-- GlotLID is the language identifier behind [FineWeb2](https://arxiv.org/abs/2506.20920), Hugging Face's multilingual pre-training dataset, which I also contributed to {% cite penedo-2025-fineweb2 %}, and behind [FinePDFs](https://huggingface.co/datasets/HuggingFaceFW/finepdfs) and Meta's [Omnilingual MT](https://arxiv.org/abs/2603.16309).
+- GlotLID is the language identifier behind [FineWeb2](https://arxiv.org/abs/2506.20920), Hugging Face's multilingual pre-training dataset, and behind [FinePDFs](https://huggingface.co/datasets/HuggingFaceFW/finepdfs) and Meta's [Omnilingual MT](https://arxiv.org/abs/2603.16309).
 - GlotScript is used in [EMMA-500](https://arxiv.org/abs/2409.17892).
 - GlotStoryBook is used in [BabyBabelLM](https://arxiv.org/abs/2510.10159).
 
-I also contributed to FineTranslations {% cite penedo-2026-finetranslations %}.
+With Hugging Face, I also co-authored two large multilingual datasets:
+
+- **FineWeb2**, pre-training data for 1,000+ languages, with one pipeline adapted to every language {% cite penedo-2025-fineweb2 %}.
+- **FineTranslations**, a parallel dataset of over one trillion tokens between English and 500+ languages, built by translating FineWeb2 documents into English, to improve machine translation into lower-resource languages {% cite penedo-2026-finetranslations %}.
 
 I have also worked on understanding what multilingual and code models learn inside: evaluating English-centric LLMs through cross-lingual alignment {% cite kargaran-2025-mexa %}, how programming concepts and neurons are shared in code models {% cite kargaran-2025-programming %}, relation-specific neurons {% cite liu-2025-relation %}, how multilingual factual knowledge is acquired during pretraining {% cite liu-2025-tracing %}, and how transliteration improves cross-lingual alignment {% cite liu-2025-transliterations %}.
 

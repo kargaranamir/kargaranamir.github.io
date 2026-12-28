@@ -9,8 +9,8 @@ nav_order: 3
 glot:
   - name: GlotLID
     logo: glotlid-mark.svg
-    tagline: Language identification for 2,000+ labels
-    about: An open-source fastText language identifier covering more than 2,000 labels, built for noisy web text and low-resource languages.
+    tagline: Language identification for 2,500+ languages
+    about: An open-source fastText language identifier built for noisy web text and low-resource languages. The new GlotLID v4 covers more than 2,500 languages.
     paper: https://aclanthology.org/2023.findings-emnlp.410/
     venue: EMNLP 2023
     repo: cisnlp/GlotLID
