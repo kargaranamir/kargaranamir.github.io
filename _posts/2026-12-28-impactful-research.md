@@ -64,6 +64,7 @@ I have also worked on understanding what multilingual and code models learn insi
 
 - **A booklet for every language and script.** The [CommonGlot website](https://commonglot.github.io) is a directory, like Glottolog or Ethnologue but focused on technology, covering 7,000+ languages and 170+ scripts. Each language and writing system gets a page showing where it is spoken, how it is written, how endangered it is, and which language identifiers, corpora, language models, and OCR systems support it today. It makes the coverage gaps visible, which is the first step to closing them.
 - **UDHR+**, a collection of translations of the Universal Declaration of Human Rights, one of the few texts that exists in hundreds of languages and scripts, and a common starting point for parallel data and evaluation.
+- **[fastText-turbo](https://github.com/CommonGlot/fastText-turbo)**, a drop-in replacement for fastText (`pip install fasttext-turbo`) that makes language identifiers like GlotLID, and any other fastText model, much faster: the same models and predictions, about 4x faster on a single CPU core, multi-threaded batch prediction, and GPU prediction that roughly triples throughput, which matters when you filter web-scale data.
 
 Most of the world's languages are still computationally invisible, and closing that gap will not come from another 0.3-point gain on English. It comes from open resources, from a public record of what exists, and from people who care about their languages working together.
 
